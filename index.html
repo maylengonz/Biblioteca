@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+</head>
+<body>
+<h1>Biblioteca</h1>
+
+<h2>Añadir nuevo libro</h2>
+
+<p>ISBN: <input type="text" id="isbnINPUT" name="isbn"></p>
+<p>Título: <input type="text" id="tituloINPUT" name="titulo"></p>
+<p>Autor: <input type="text" id="autorINPUT" name="autor"></p>
+<p>Editorial: <input type="text" id="editorialINPUT" name="editorial"></p>
+<p>Año: <input type="text" id="añoINPUT" name="año"></p>
+<p>Género: <input type="text" id="generoINPUT" name="genero"></p>
+
+<button id="agregarLibro">Agregar libro</button>
+<h2>Buscar libro</h2>
+<p>Título: <input type="text" id="buscarINPUT">
+<button id="limpiarBusqueda">Limpiar búsqueda</button></p>
+
+<h2>Libros registrados</h2>
+<table border="1">
+    <thead>
+        <tr>
+            <th>ISBN</th>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Editorial</th>
+            <th>Año</th>
+            <th>Género</th>
+         </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+</table>
+
+<script src=""></script>
+   
+</html>
